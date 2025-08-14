@@ -43,6 +43,7 @@ runs:
                     StateSaveLocation: /var/lib/slurm/slurmctld
                     AccountingStorageType: accounting_storage/slurmdbd
                     SelectType: select/cons_res
+                    MinJobAge: 43200
                 slurmdbd_config:
                     StorageType: accounting_storage/mysql
                     PidFile: /run/slurmdbd.pid
